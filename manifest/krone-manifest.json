@@ -1,7 +1,7 @@
 {
-  "manifestVersion": 10,
-  "createdAt": "2026-10-30T20:46:51.166Z",
-  "note": "",
+  "manifestVersion": 11,
+  "createdAt": "2026-12-01T16:44:56.097Z",
+  "note": "Krone Client 1.0.10: Browse-Kategorie (Mods, Resource Packs, Shader, Data Packs), Trade Preview in der Handelsliste",
   "required": false,
   "profiles": [
     {
@@ -10,10 +10,10 @@
       "loader": "fabric",
       "krone": {
         "modId": "krone-client",
-        "version": "1.0.2",
-        "fileName": "krone-client-1.0.2.jar",
-        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/56888fa010c9e835/krone-client-1.0.2.jar",
-        "sha512": "56888fa010c9e835e24f5807407f7f387c7bcfb4681d6bac39118d22a286fc8e07759df5f040134a5e1b3c132e26ba6f6dfe97339b12244dbc9ec117eff57c09"
+        "version": "1.0.10",
+        "fileName": "krone-client-1.0.10+1.21.11.jar",
+        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/0d0473f1e2a9817c/krone-client-1.0.10+1.21.11.jar",
+        "sha512": "0d0473f1e2a9817cf34ad043d4c3d305ee9c1e65ede95f6454c69fb1e6809447c12f2a8946f297b18fb124861a2ba340b8a44883347df0fe50992e5517027b85"
       },
       "extras": [],
       "mods": [
@@ -63,12 +63,12 @@
         },
         {
           "projectId": "qQyHxfxd",
-          "versionId": "rhykGstm",
+          "versionId": "itJ3L9xA",
           "title": "No Chat Reports",
-          "version": "Fabric-1.21.11-v2.18.0",
-          "fileName": "NoChatReports-FABRIC-1.21.11-v2.18.0.jar",
-          "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/rhykGstm/NoChatReports-FABRIC-1.21.11-v2.18.0.jar",
-          "sha512": "d2c35cc8d624616f441665aff67c0e366e4101dba243bad25ed3518170942c1a3c1a477b28805cd1a36c44513693b1c55e76bea627d3fced13927a3d67022ccc",
+          "version": "Fabric-MC1.21.11-v2.18.3",
+          "fileName": "NoChatReports-FABRIC-MC1.21.11-v2.18.3.jar",
+          "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/itJ3L9xA/NoChatReports-FABRIC-MC1.21.11-v2.18.3.jar",
+          "sha512": "369f413f19c251f795c1499276909dbfa157662d7fb5e7e99370330849afa16ccba04cc5021d3a76fe50a297a36b4a9597ad572e39d174122644dd8e65e9fece",
           "enabled": true,
           "mode": "latest"
         },
@@ -85,12 +85,12 @@
         },
         {
           "projectId": "k2ZPuTBm",
-          "versionId": "oA7G5vf1",
+          "versionId": "Ebucxmaa",
           "title": "Essential Mod",
-          "version": "1.5.1",
-          "fileName": "Essential_1-5-1_fabric_1-21-11.jar",
-          "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/oA7G5vf1/Essential_1-5-1_fabric_1-21-11.jar",
-          "sha512": "880ff999837b10bed2c492dbcbfc353588754c2dcf75c79a560977ebc93f74131c41d2b0a7dce3e49cc1f2012bc67a1d4f2765a600e9b395c538dcc2bbdd9418",
+          "version": "1.5.2",
+          "fileName": "Essential_1-5-2_fabric_1-21-11.jar",
+          "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/Ebucxmaa/Essential_1-5-2_fabric_1-21-11.jar",
+          "sha512": "3027978a481157fea5c1df5ab76e9f75056dcde386af73e1f0c494ac85186a14caed78014aabb1b89e489e89df90a617d1d111e1cce39ade94f302b814b13394",
           "enabled": true,
           "mode": "latest"
         },
@@ -135,6 +135,65 @@
           "fileName": "fast-ip-ping-v1.0.12-mc1.21.11-fabric.jar",
           "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/d92wadxK/fast-ip-ping-v1.0.12-mc1.21.11-fabric.jar",
           "sha512": "965b6d26c426550951e071679b58f09fed9b8ff68e6d38b3b867477c080009d1f2bbbe909ae47457a55377ae1b8f12e860650b2fd22728eb603e309a38126a0c",
+          "enabled": true,
+          "mode": "latest"
+        }
+      ]
+    },
+    {
+      "key": "1.21.10|fabric",
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "krone": {
+        "modId": "krone-client",
+        "version": "1.0.10",
+        "fileName": "krone-client-1.0.10+1.21.10.jar",
+        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/0f929d4b18e8ac18/krone-client-1.0.10+1.21.10.jar",
+        "sha512": "0f929d4b18e8ac1862732cff01339c2f864a5a38c6c532e18f06c619c2459484ea90e2483243319598e2818a881212a41dda60eabc356150473545364b69c0dc"
+      },
+      "extras": [],
+      "mods": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": "tV4Gc0Zo",
+          "title": "Fabric API",
+          "version": "0.138.4+1.21.10",
+          "fileName": "fabric-api-0.138.4+1.21.10.jar",
+          "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/tV4Gc0Zo/fabric-api-0.138.4%2B1.21.10.jar",
+          "sha512": "5e64c53391dfd1c059777d671c52be17a4e27a29d9bd7340ea9e3f55ce7a770b38db0a15e0966e981ee8c1b9372fb89543a278521624689268acebb85bd5c6e9",
+          "enabled": true,
+          "mode": "latest"
+        },
+        {
+          "projectId": "AANobbMI",
+          "versionId": "sFfidWgd",
+          "title": "Sodium",
+          "version": "mc1.21.10-0.7.3-fabric",
+          "fileName": "sodium-fabric-0.7.3+mc1.21.10.jar",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/sFfidWgd/sodium-fabric-0.7.3%2Bmc1.21.10.jar",
+          "sha512": "1cccdc75d972f5c176a488dcc84cce7320b608a2d105412f2847245affbf5aa22b1995eda392132453fa6e1a9154ac99a87acaf8d7989b9f1a23ac1059a93daf",
+          "enabled": true,
+          "mode": "latest"
+        },
+        {
+          "projectId": "gvQqBUqZ",
+          "versionId": "NsswKiwi",
+          "title": "Lithium",
+          "version": "mc1.21.10-0.20.1-fabric",
+          "fileName": "lithium-fabric-0.20.1+mc1.21.10.jar",
+          "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/NsswKiwi/lithium-fabric-0.20.1%2Bmc1.21.10.jar",
+          "sha512": "79b2892d123f3bb12649927dd8fccc25c955ff38a19f3aba7cd0180c4cf5506c2a76d49418b13050f90bba7bb59f3623af06e8a275e2ae8c63808084043902bb",
+          "enabled": true,
+          "mode": "latest"
+        },
+        {
+          "projectId": "uXXizFIs",
+          "versionId": "bPLllEgi",
+          "title": "FerriteCore",
+          "version": "8.1.0-fabric",
+          "fileName": "ferritecore-8.1.0-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/bPLllEgi/ferritecore-8.1.0-fabric.jar",
+          "sha512": "0596c83d69867380260e20500e5ab184415a1178317464c2b7c8c68a87db435fbe7a80b22b4f50b56558d6506f7dbb35ad7bda16f46eab5b79d38f0d726f08f5",
           "enabled": true,
           "mode": "latest"
         }
