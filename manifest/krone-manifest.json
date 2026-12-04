@@ -1,7 +1,7 @@
 {
-  "manifestVersion": 12,
-  "createdAt": "2026-12-04T18:54:24.257Z",
-  "note": "Krone Client 1.0.12: Emote-Wheel repariert, Hotkeys-Seite, Panorama der neuesten Version",
+  "manifestVersion": 13,
+  "createdAt": "2026-12-04T19:39:36.301Z",
+  "note": "1.0.13: Absturz beim Öffnen des Krone-Menüs in einer Welt behoben (Can only blur once per frame).",
   "required": false,
   "profiles": [
     {
@@ -10,10 +10,10 @@
       "loader": "fabric",
       "krone": {
         "modId": "krone-client",
-        "version": "1.0.12",
-        "fileName": "krone-client-1.0.12+1.21.11.jar",
-        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/d01a8002d750186f/krone-client-1.0.12+1.21.11.jar",
-        "sha512": "d01a8002d750186f0c041ddbc5a18048bb0b44a67b6b1a1eb3660ad6f8c55845b47e2bd690c3cde61f157e727446daceaba952882bd15d89f17a16b896eb8f21"
+        "version": "1.0.13",
+        "fileName": "krone-client-1.0.13+1.21.11.jar",
+        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/8e0d533669cd4601/krone-client-1.0.13+1.21.11.jar",
+        "sha512": "8e0d533669cd4601a7cb2f1513d8bf609c9c028407b750b8e7a28488775bb45af781e0b72e0381cc73ef32367dff9040ac165423ac6fd96696544f477681bd4a"
       },
       "extras": [],
       "mods": [
@@ -146,10 +146,10 @@
       "loader": "fabric",
       "krone": {
         "modId": "krone-client",
-        "version": "1.0.12",
-        "fileName": "krone-client-1.0.12+1.21.10.jar",
-        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/18dd79458261c630/krone-client-1.0.12+1.21.10.jar",
-        "sha512": "18dd79458261c63087430262e607192cb632ac802ed90515ac24afbb0d23e8711890009d0c17c0137e33d22298aad410a114d2d23855cc5e4fcc2dee28ac53c4"
+        "version": "1.0.13",
+        "fileName": "krone-client-1.0.13+1.21.10.jar",
+        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/d3921ed523c5f28c/krone-client-1.0.13+1.21.10.jar",
+        "sha512": "d3921ed523c5f28c95fbd8f5be5ee95189b32c65bedf8618860579e56c02e3f2d819543f42a5f64c174007f8420d0e0db0b85527a08553f87d23a7d947844163"
       },
       "extras": [],
       "mods": [
