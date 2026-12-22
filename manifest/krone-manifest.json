@@ -1,7 +1,7 @@
 {
-  "manifestVersion": 15,
-  "createdAt": "2026-12-05T18:21:29.036Z",
-  "note": "In-Game-Apps: Spotify, Discord, YouTube Music und YouTube mit Taste U direkt im Spiel (braucht Launcher 1.0.13)",
+  "manifestVersion": 16,
+  "createdAt": "2026-12-22T13:18:59.869Z",
+  "note": "Krone Client 1.0.16",
   "required": false,
   "profiles": [
     {
@@ -10,10 +10,10 @@
       "loader": "fabric",
       "krone": {
         "modId": "krone-client",
-        "version": "1.0.15",
-        "fileName": "krone-client-1.0.15+1.21.11.jar",
-        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/4f4bc5a7d896a557/krone-client-1.0.15+1.21.11.jar",
-        "sha512": "4f4bc5a7d896a5575b1cfc9f2e4ea0f59fdb71628848b11bdf761485d3e9925fedc80cbe9a4d2c0dd4c714df53b7aade7610cd3abd1316495b00e7eb935ae05f"
+        "version": "1.0.16",
+        "fileName": "krone-client-1.0.16+1.21.11.jar",
+        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/37d9a8e95bc07bbd/krone-client-1.0.16+1.21.11.jar",
+        "sha512": "37d9a8e95bc07bbdd463f28d0965ccab01810b5ac463838aaa8239a54d3cba5976ead12f2ad12633f3820879ccd83b761dd58cc27deb6352458bc92441f36dad"
       },
       "extras": [],
       "mods": [
@@ -30,12 +30,12 @@
         },
         {
           "projectId": "AANobbMI",
-          "versionId": "rkdTcxoT",
+          "versionId": "YDluZZCl",
           "title": "Sodium",
-          "version": "mc1.21.11-0.8.14-fabric",
-          "fileName": "sodium-fabric-0.8.14+mc1.21.11.jar",
-          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/rkdTcxoT/sodium-fabric-0.8.14%2Bmc1.21.11.jar",
-          "sha512": "04c43f9e8534b87a52c42ffd51b0e344d4ef92dc9cc52da33d13af6a18bf74b05380d2027f1e0db982698d0aff274c42741c1e21b313b0cd75ed3af005fc98d9",
+          "version": "mc1.21.11-0.8.15-fabric",
+          "fileName": "sodium-fabric-0.8.15+mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/YDluZZCl/sodium-fabric-0.8.15%2Bmc1.21.11.jar",
+          "sha512": "3b1b7f8616e65abeff433f7f104b58aa23ae8dc600452bbf44fc31fa384732a5d006df332dfb9784cf2a2eac220fc48ebc7547c023ad564f404a034b4b20fdb5",
           "enabled": true,
           "mode": "latest"
         },
@@ -85,12 +85,12 @@
         },
         {
           "projectId": "k2ZPuTBm",
-          "versionId": "UuRJZQ97",
+          "versionId": "V5kejaea",
           "title": "Essential Mod",
-          "version": "1.5.2.1",
-          "fileName": "Essential_1-5-2-1_fabric_1-21-11.jar",
-          "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/UuRJZQ97/Essential_1-5-2-1_fabric_1-21-11.jar",
-          "sha512": "e0f8e1f2877561e7c28a6dc1a24d89c57805061ea7e5569f7775406fae04d29e2bcc10dcc03c23a1489b5658fbec52d1a2e2eab59c905c903ebde52c4a84a782",
+          "version": "1.5.3",
+          "fileName": "Essential_1-5-3_fabric_1-21-11.jar",
+          "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/V5kejaea/Essential_1-5-3_fabric_1-21-11.jar",
+          "sha512": "a402bfacb6a4b5e076e779b5ada950c42045aa2efe4f451bce962111a1c10aafdf5d258da86631a9160eef9e90a67a9a51d3f9a8ec393da6768c21f710e4f4ac",
           "enabled": true,
           "mode": "latest"
         },
@@ -107,12 +107,12 @@
         },
         {
           "projectId": "9s6osm5g",
-          "versionId": "xuX40TN5",
+          "versionId": "H5PKdRcX",
           "title": "Cloth Config API",
-          "version": "21.11.153+fabric",
-          "fileName": "cloth-config-21.11.153-fabric.jar",
-          "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/xuX40TN5/cloth-config-21.11.153-fabric.jar",
-          "sha512": "8f455489d4b71069e998568cf4e1450116f4360a4eb481cd89117f629c6883164886cf63ca08ac4fc929dd13d1112152755a6216d4a1498ee6406ef102093e51",
+          "version": "21.11.169+fabric",
+          "fileName": "cloth-config-21.11.169-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/H5PKdRcX/cloth-config-21.11.169-fabric.jar",
+          "sha512": "c3be6c1c8a94c69a888b5694e88dfece1e4512944bc32b7ca03f9ff0dbff056c52794598348b661064e68443e973647db76536431c11322a9d66875105ae4d0d",
           "enabled": true,
           "mode": "latest"
         },
@@ -129,12 +129,12 @@
         },
         {
           "projectId": "9mtu0sUO",
-          "versionId": "d92wadxK",
+          "versionId": "dYg9oNId",
           "title": "Fast IP Ping",
-          "version": "v1.0.12-mc1.21.11-fabric",
-          "fileName": "fast-ip-ping-v1.0.12-mc1.21.11-fabric.jar",
-          "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/d92wadxK/fast-ip-ping-v1.0.12-mc1.21.11-fabric.jar",
-          "sha512": "965b6d26c426550951e071679b58f09fed9b8ff68e6d38b3b867477c080009d1f2bbbe909ae47457a55377ae1b8f12e860650b2fd22728eb603e309a38126a0c",
+          "version": "v1.0.13-mc1.21.11-fabric",
+          "fileName": "fast-ip-ping-v1.0.13-mc1.21.11-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/dYg9oNId/fast-ip-ping-v1.0.13-mc1.21.11-fabric.jar",
+          "sha512": "f0d0478a6446ed9014518f392b2ff37cbdf7335c66c17fdeca5e2f0b85df7c042c648cfd2fe0eec609866cb393a754100f03712b49eb5190b07536f5ebf98438",
           "enabled": true,
           "mode": "latest"
         }
@@ -146,10 +146,10 @@
       "loader": "fabric",
       "krone": {
         "modId": "krone-client",
-        "version": "1.0.15",
-        "fileName": "krone-client-1.0.15+1.21.10.jar",
-        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/0347f865ce4dc5de/krone-client-1.0.15+1.21.10.jar",
-        "sha512": "0347f865ce4dc5de71860221ff9fbf09590bb8bfa4eb87dc73a8f4988438bc2fb270141cbc345124be65c262077003084e9ce1c82e61daca1ba360b4cf62aee8"
+        "version": "1.0.16",
+        "fileName": "krone-client-1.0.16+1.21.10.jar",
+        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/2e3b715a2dcd97da/krone-client-1.0.16+1.21.10.jar",
+        "sha512": "2e3b715a2dcd97da69ef2defd7645a47faafe0df09cf6ddb682fd8692a9ef52c4797f73014dd357fd46052fa19456dae1a19445671a00248bf99c8413ad765ac"
       },
       "extras": [],
       "mods": [
