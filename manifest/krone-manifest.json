@@ -1,7 +1,7 @@
 {
-  "manifestVersion": 16,
-  "createdAt": "2026-12-22T13:18:59.869Z",
-  "note": "Krone Client 1.0.16",
+  "manifestVersion": 17,
+  "createdAt": "2026-12-22T14:38:56.196Z",
+  "note": "Krone Client 1.0.17",
   "required": false,
   "profiles": [
     {
@@ -10,10 +10,10 @@
       "loader": "fabric",
       "krone": {
         "modId": "krone-client",
-        "version": "1.0.16",
-        "fileName": "krone-client-1.0.16+1.21.11.jar",
-        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/37d9a8e95bc07bbd/krone-client-1.0.16+1.21.11.jar",
-        "sha512": "37d9a8e95bc07bbdd463f28d0965ccab01810b5ac463838aaa8239a54d3cba5976ead12f2ad12633f3820879ccd83b761dd58cc27deb6352458bc92441f36dad"
+        "version": "1.0.17",
+        "fileName": "krone-client-1.0.17+1.21.11.jar",
+        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/6f0dbb82935ff6fb/krone-client-1.0.17+1.21.11.jar",
+        "sha512": "6f0dbb82935ff6fb87856b741b3687a841b46cacb9d98a3ea0aa85c155e42a7af2b758ed006da39ca66ba0a19dc2313cd77e86d1cc2ed4d009c2bb482679aa6a"
       },
       "extras": [],
       "mods": [
@@ -146,10 +146,10 @@
       "loader": "fabric",
       "krone": {
         "modId": "krone-client",
-        "version": "1.0.16",
-        "fileName": "krone-client-1.0.16+1.21.10.jar",
-        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/2e3b715a2dcd97da/krone-client-1.0.16+1.21.10.jar",
-        "sha512": "2e3b715a2dcd97da69ef2defd7645a47faafe0df09cf6ddb682fd8692a9ef52c4797f73014dd357fd46052fa19456dae1a19445671a00248bf99c8413ad765ac"
+        "version": "1.0.17",
+        "fileName": "krone-client-1.0.17+1.21.10.jar",
+        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/4015a5fd123cad57/krone-client-1.0.17+1.21.10.jar",
+        "sha512": "4015a5fd123cad57b24a54d4b52f2ba08cf7b50da67d9f4cd2a06f05485f47e3ad9233e958f80fe3458cd1968911e809fef6e2906201ce8a13e452caf0840662"
       },
       "extras": [],
       "mods": [
