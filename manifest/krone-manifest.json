@@ -1,7 +1,7 @@
 {
-  "manifestVersion": 21,
-  "createdAt": "2026-12-27T18:44:22.133Z",
-  "note": "Krone Client 1.0.30: Cosmetics und Emotes anderer Krone-Spieler sichtbar, Party-Schutz, neue Party-Lobby, 21 neue Tweaks, 315 Cosmetics und 160 Emotes",
+  "manifestVersion": 22,
+  "createdAt": "2026-12-28T12:47:29.676Z",
+  "note": "Krone Client 1.0.33: acht Themes wie Liquid Glass, ruhigeres Menü, elf neue Tweaks, Wetter nur für dich ändern, Hard-Parkour und zehn schwere Dropper-Level. Freunden beitreten klappt jetzt auch mit anderen Mods und schneller.",
   "required": false,
   "profiles": [
     {
@@ -10,10 +10,10 @@
       "loader": "fabric",
       "krone": {
         "modId": "krone-client",
-        "version": "1.0.30",
-        "fileName": "krone-client-1.0.30+1.21.11.jar",
-        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/c0065b37cd4456e4/krone-client-1.0.30+1.21.11.jar",
-        "sha512": "c0065b37cd4456e44d1394088e0b2b04d018c63f1d9e767991f43f3778c17bd269aeaad39f647a1e22b7b9ca5dce52fcf5251255c22ea26d014766ce5c15de89"
+        "version": "1.0.33",
+        "fileName": "krone-client-1.0.33+1.21.11.jar",
+        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/73effc32dcb2b45c/krone-client-1.0.33+1.21.11.jar",
+        "sha512": "73effc32dcb2b45c337e374ca16db0299249bd38dc7eef8816935bf8a4954e5f1f09809e5822df6628400e2464ae0f237d38ea845c6243f138d1fb70ce8db784"
       },
       "extras": [],
       "mods": [
@@ -146,10 +146,10 @@
       "loader": "fabric",
       "krone": {
         "modId": "krone-client",
-        "version": "1.0.30",
-        "fileName": "krone-client-1.0.30+1.21.10.jar",
-        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/755db82aeab5985a/krone-client-1.0.30+1.21.10.jar",
-        "sha512": "755db82aeab5985a39823ec924714cdebb94f6df7299648facf2f13c17a8f4cca8efe422764709cb8d5c1c874ab7257ffa3b8fad373b47b2d3d04e585296e557"
+        "version": "1.0.33",
+        "fileName": "krone-client-1.0.33+1.21.10.jar",
+        "url": "https://raw.githubusercontent.com/henkefelix88-blip/krone-launcher-releases/main/manifest/jars/dd431f0d603f6255/krone-client-1.0.33+1.21.10.jar",
+        "sha512": "dd431f0d603f6255adcf19db0c9e1636e444574c157c29282563594b588d73bea54ae40ccd80d58848cf80eb74411c9e0d286bc7cc9842ee44c092eeb86e1e6a"
       },
       "extras": [],
       "mods": [
